@@ -39,3 +39,7 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 ## Release
 
 `v1.0.0` 提供独立 exe，下载后双击即可运行。
+
+## License
+
+本项目采用 [MIT License](LICENSE)。
